@@ -1,0 +1,6 @@
+{
+  "name": "AI Invoice Generator",
+  "description": "Invoicing workspace for student freelancers and small service providers with integer paise arithmetic, AI-assisted line items, and printable PDF sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
